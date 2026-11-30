@@ -325,8 +325,6 @@ The laughing skull is drawn with vector primitives (not a bitmap), so it stays c
 
 Based on work by:
 
-- [n0xa](https://github.com/n0xa/) — original Evil Portal
-- [Kuush01](https://github.com/Kuush01) — modifications
 - [raphntc](https://github.com/raphntc) — M5StickC Plus port and further improvements
 
 ---
